@@ -7,6 +7,8 @@ import zelenogradskBakery from '../../design/blog-source/reading-20261107/zeleno
 import applePreparation from '../../design/blog-source/reading-20261107/apple-recipe-preparation.png';
 import cabbagePreparation from '../../design/blog-source/reading-20261107/cabbage-recipe-preparation.png';
 import quicheAssembly from '../../design/blog-source/reading-20261107/quiche-recipe-assembly.png';
+import companyFlavours from '../../design/blog-source/reading-20261130/company-flavours.png';
+import companySetExamples from '../../design/blog-source/reading-20261130/company-set-examples.png';
 
 const scenes = {
   delivery: { image: delivery, alt: 'Пирог в крафтовой коробке, чашки и блокнот на деревянном столе у окна с видом на Балтику', caption: 'Для ужина в апартаментах удобно заранее продумать общий стол: еду, напитки и посуду.' },
@@ -44,5 +46,9 @@ export function journalFigures(slug: string, sectionCount: number, city = false)
   const primary = atHome ? scenes.delivery : coastal ? scenes.picnic : scenes.kitchen;
   const result = [{ ...primary, afterSection: Math.min(1, sectionCount - 1) }];
   if (sectionCount >= 6) result.push({ ...(coastal ? scenes.delivery : scenes.picnic), afterSection: Math.max(3, Math.floor(sectionCount * .65)) });
+  if (slug === 'kak-vybrat-pirogi-na-kompaniyu') result.push(
+    { image: companyFlavours, afterSection: 4, alt: 'Три начинки для общего стола: мясо, капуста, яблоко и брусника. Список вопросов к каждому вкусу приведён в таблице выше.', caption: 'Распределите вес с учётом вкусов гостей и проверьте состав теста и начинки.' },
+    { image: companySetExamples, afterSection: 5, alt: 'На шестерых 1,5 кг: мясо 1 кг и капуста 500 г. На девятерых 2,5 кг: мясо и капуста по 1 кг, яблоко с брусникой 500 г.', caption: 'Две подборки при расчёте 250 г на гостя. Для девятерых 2,25 кг округлены вверх до 2,5 кг.' },
+  );
   return result;
 }
