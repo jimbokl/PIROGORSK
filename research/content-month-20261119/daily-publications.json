@@ -36,7 +36,7 @@
       "indexnow": {
         "status": "received-by-all",
         "urls": 283,
-        "checkedAt": "2026-11-19T08:56:01.120Z",
+        "checkedAt": "2026-11-19T08:56:01.12Z",
         "receivers": [
           {
             "endpoint": "https://api.indexnow.org/indexnow",
@@ -405,6 +405,15 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-01",
+      "topicId": "CNT-113",
+      "slug": "galeta-s-tykvoy-i-syrom",
+      "url": "https://pirogorsk.ru/journal/galeta-s-tykvoy-i-syrom/",
+      "status": "preparing",
+      "startedAt": "2026-12-01T08:00:14.575Z",
+      "localDraft": "BRIEFS.md#cnt-113"
     }
   ]
 }

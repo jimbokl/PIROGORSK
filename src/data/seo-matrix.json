@@ -5144,5 +5144,27 @@
       "/journal/skolko-piroga-na-cheloveka/",
       "/journal/kak-narezat-pirog/"
     ]
+  },
+  {
+    "path": "/journal/galeta-s-tykvoy-i-syrom/",
+    "cluster": "editorial",
+    "cohort": "month-202611",
+    "pageType": "article",
+    "title": "Несладкая галета с тыквой и сыром",
+    "query": "несладкая галета с тыквой и сыром",
+    "intent": "Выпечь открытую галету с тыквой и сыром на противне",
+    "monthlySearches": null,
+    "demandSource": null,
+    "serpValidated": false,
+    "ownershipBasis": "editorial_scenario_primary_sources",
+    "nextStep": {
+      "path": "/menu/",
+      "label": "Посмотреть пироги и начинки"
+    },
+    "relatedArticles": [
+      "/journal/pirog-s-tykvoy-sladkiy-i-sytnyy/",
+      "/journal/pochemu-u-piroga-syroe-dno/",
+      "/journal/pesochnoe-testo-dlya-kisha/"
+    ]
   }
 ]
