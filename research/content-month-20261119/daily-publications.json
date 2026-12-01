@@ -411,9 +411,54 @@
       "topicId": "CNT-113",
       "slug": "galeta-s-tykvoy-i-syrom",
       "url": "https://pirogorsk.ru/journal/galeta-s-tykvoy-i-syrom/",
-      "status": "preparing",
+      "status": "published",
       "startedAt": "2026-12-01T08:00:14.575Z",
-      "localDraft": "BRIEFS.md#cnt-113"
+      "localDraft": "BRIEFS.md#cnt-113",
+      "sha": "5f350d7ca3ebb4c36b61119e8852096422b4aef1",
+      "ciRunId": 46604709179,
+      "ciUrl": "https://github.com/jimbokl/PIROGORSK/actions/runs/46604709179",
+      "pushedAt": "2026-12-01T08:11:33.422698Z",
+      "publishedAt": "2026-12-01T08:31:39Z",
+      "verifiedAt": "2026-12-01T08:32:31.040Z",
+      "evidence": "releases/2026-12-01-CNT-113.md",
+      "verification": {
+        "http": 200,
+        "canonical": "https://pirogorsk.ru/journal/galeta-s-tykvoy-i-syrom/",
+        "publishedDate": "2026-12-01",
+        "modifiedDate": "2026-12-01",
+        "journalCount": 89,
+        "sitemapCount": 284,
+        "inboundLinks": 2,
+        "browserWidths": [
+          320,
+          390,
+          768,
+          1024,
+          1280
+        ],
+        "keyboard": true,
+        "noJavaScript": true,
+        "releaseCompatibility": "PASS"
+      },
+      "indexnow": {
+        "status": "received-by-all",
+        "urls": 284,
+        "checkedAt": "2026-12-01T08:31:43.913Z",
+        "receivers": [
+          {
+            "endpoint": "https://api.indexnow.org/indexnow",
+            "status": "received",
+            "httpStatus": 200,
+            "articleIncluded": true
+          },
+          {
+            "endpoint": "https://yandex.com/indexnow",
+            "status": "received",
+            "httpStatus": 200,
+            "articleIncluded": true
+          }
+        ]
+      }
     }
   ]
 }
