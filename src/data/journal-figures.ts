@@ -9,6 +9,8 @@ import cabbagePreparation from '../../design/blog-source/reading-20261107/cabbag
 import quicheAssembly from '../../design/blog-source/reading-20261107/quiche-recipe-assembly.png';
 import companyFlavours from '../../design/blog-source/reading-20261130/company-flavours.png';
 import companySetExamples from '../../design/blog-source/reading-20261130/company-set-examples.png';
+import pieTravelBox from '../../design/blog-source/reading-20261202/pie-travel-box.png';
+import pieTravelChecklist from '../../design/blog-source/reading-20261202/pie-travel-checklist.png';
 
 const scenes = {
   delivery: { image: delivery, alt: 'Пирог в крафтовой коробке, чашки и блокнот на деревянном столе у окна с видом на Балтику', caption: 'Для ужина в апартаментах удобно заранее продумать общий стол: еду, напитки и посуду.' },
@@ -49,6 +51,10 @@ export function journalFigures(slug: string, sectionCount: number, city = false)
   if (slug === 'kak-vybrat-pirogi-na-kompaniyu') result.push(
     { image: companyFlavours, afterSection: 4, alt: 'Три начинки для общего стола: мясо, капуста, яблоко и брусника. Список вопросов к каждому вкусу приведён в таблице выше.', caption: 'Распределите вес с учётом вкусов гостей и проверьте состав теста и начинки.' },
     { image: companySetExamples, afterSection: 5, alt: 'На шестерых 1,5 кг: мясо 1 кг и капуста 500 г. На девятерых 2,5 кг: мясо и капуста по 1 кг, яблоко с брусникой 500 г.', caption: 'Две подборки при расчёте 250 г на гостя. Для девятерых 2,25 кг округлены вверх до 2,5 кг.' },
+  );
+  if (slug === 'kak-perevezti-pirog') result.push(
+    { image: pieTravelBox, afterSection: 0, alt: 'Разрез коробки с пирогом. Пищевая подложка опирается на дно. Боковые упоры удерживают подложку. Между пирогом и крышкой есть зазор.', caption: 'По бокам зафиксируйте подложку. Дно коробки должно полностью опираться на ровную поверхность.' },
+    { image: pieTravelChecklist, afterSection: 4, alt: 'Перед дорогой проверьте срок и температуру по маркировке, закрепите коробку, подготовьте термосумку при необходимости и освободите место для хранения по приезде.', caption: 'Проверьте условия хранения до выезда. Сразу определите, куда убрать пирог, если подача будет позже.' },
   );
   return result;
 }
