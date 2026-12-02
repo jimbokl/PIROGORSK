@@ -465,9 +465,54 @@
       "topicId": "CNT-114",
       "slug": "kak-perevezti-pirog",
       "url": "https://pirogorsk.ru/journal/kak-perevezti-pirog/",
-      "status": "preparing",
+      "status": "published",
       "startedAt": "2026-12-02T08:03:57.650Z",
-      "localDraft": "BRIEFS.md#cnt-114"
+      "localDraft": "BRIEFS.md#cnt-114",
+      "sha": "268331fd6119d3df0d5f8ecc4f93bd0f6d62547e",
+      "ciRunId": 46839234133,
+      "ciUrl": "https://github.com/jimbokl/PIROGORSK/actions/runs/46839234133",
+      "pushedAt": "2026-12-02T08:12:46.2913905Z",
+      "publishedAt": "2026-12-02T08:31:22Z",
+      "verifiedAt": "2026-12-02T08:32:24.892Z",
+      "evidence": "releases/2026-12-02-CNT-114.md",
+      "verification": {
+        "http": 200,
+        "canonical": "https://pirogorsk.ru/journal/kak-perevezti-pirog/",
+        "publishedDate": "2026-10-31",
+        "modifiedDate": "2026-12-02",
+        "journalCount": 89,
+        "sitemapCount": 284,
+        "contextLinks": 3,
+        "browserWidths": [
+          320,
+          390,
+          768,
+          1024,
+          1280
+        ],
+        "keyboard": true,
+        "noJavaScript": true,
+        "releaseCompatibility": "PASS"
+      },
+      "indexnow": {
+        "status": "received-by-all",
+        "urls": 284,
+        "checkedAt": "2026-12-02T08:31:26.409Z",
+        "receivers": [
+          {
+            "endpoint": "https://api.indexnow.org/indexnow",
+            "status": "received",
+            "httpStatus": 200,
+            "articleIncluded": true
+          },
+          {
+            "endpoint": "https://yandex.com/indexnow",
+            "status": "received",
+            "httpStatus": 200,
+            "articleIncluded": true
+          }
+        ]
+      }
     }
   ]
 }
